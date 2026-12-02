@@ -16,6 +16,8 @@ This curriculum has seven phases.
 - [Lab 06: The C++ Standard Library, `std::cin`, and `std::cout`](labs/lab-06-standard-library/lab-06-standard-library.md)
 - [Lab 07: Scope and Mutability](labs/lab-07-scope-and-mutability/lab-07-scope-and-mutability.md)
 
+**Assignment:** [Badminton Group Manager](assignments/assignment-01-phase01/badminton-group-manager.md)
+
 ### Phase 2: Collection & Basic Data Structures
 
 Labs for this phase will be added later.
