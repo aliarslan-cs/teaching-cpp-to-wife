@@ -1,9 +1,9 @@
 #include <iostream>
 
 int main () {
-    int age = 54;
+    int age = 10;
 
-    if (age <= 13) {
+    if (age == 10) {
         std::cout << "You are a child!\n";
     }
     else if (age <= 18) {
